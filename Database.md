@@ -22,6 +22,7 @@ This time series table stores user health data and contains the following fields
 * weight - int - Weight of user on this day
 
 Primary key: user_id, date
+
 Foreign keys: user_id (users.id)
 
 ## competitions
@@ -43,4 +44,5 @@ This junction table tracks which user is enrolled in which competition and conta
 * admin - boolean - Admin status of user in competition
 
 Primary key: id
+
 Foreign keys: user_id (users.id), comp_id (competitions.id)
